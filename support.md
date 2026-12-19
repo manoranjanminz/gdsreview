@@ -8,7 +8,7 @@ GDSReview is an iPad and Mac app for viewing and reviewing GDSII chip layouts, m
 
 ## Contact
 
-Email: **SUPPORT_EMAIL**
+Email: **gdsreview.app@gmail.com**
 
 I usually reply within a few days. For bug reports, please include:
 
