@@ -27,4 +27,4 @@ If this policy changes, the updated version will be posted on this page with a n
 
 ## Contact
 
-Questions about privacy: **SUPPORT_EMAIL**
+Questions about privacy: **gdsreview.app@gmail.com**
